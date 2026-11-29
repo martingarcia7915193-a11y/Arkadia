@@ -1,0 +1,573 @@
+{
+  "id": "fabulously-optimized",
+  "name": "Fabulously Optimized",
+  "version": "15.0.0-beta.5",
+  "minecraft_version": "26.3",
+  "modloader": "fabric",
+  "category": "oficiales",
+  "modloader_version": "0.20.1",
+  "description": "Beautiful graphics, speedy performance and familiar features in a simple package. Wilderness Bound beta!",
+  "icon": "https://cdn.modrinth.com/data/1KVo5zza/d8152911f8fd5d7e9a8c499fe89045af81fe816e_96.webp",
+  "mods": [
+    {
+      "name": "BetterGrassify",
+      "modrinth_id": "m5T5xmUy",
+      "version_id": "8qcmuwZa",
+      "version": "1.8.8+fabric.26.3"
+    },
+    {
+      "name": "Config Manager",
+      "modrinth_id": "jlNms3Jp",
+      "version_id": "Y8TbsBtJ",
+      "version": "1.1.6"
+    },
+    {
+      "name": "Crash Assistant",
+      "modrinth_id": "ix1qq8Ux",
+      "version_id": "alR3tamq",
+      "version": "1.11.14"
+    },
+    {
+      "name": "Forge Config API Port",
+      "modrinth_id": "ohNO6lps",
+      "version_id": "JpKvrr9J",
+      "version": "26.3.1"
+    },
+    {
+      "name": "ImmediatelyFast",
+      "modrinth_id": "5ZwdcRci",
+      "version_id": "3MP9UR23",
+      "version": "1.17.1+26.3-fabric"
+    },
+    {
+      "name": "Ixeris",
+      "modrinth_id": "p8RJPJIC",
+      "version_id": "mj30lAl8",
+      "version": "4.6.11+26.3-fabric"
+    },
+    {
+      "name": "Animatica Refabricated",
+      "modrinth_id": "xEyZuswh",
+      "version_id": "6kPLR90Q",
+      "version": "0.7.0+beta.3+26.3-fabric"
+    },
+    {
+      "name": "Better Block Entities",
+      "modrinth_id": "ONZm0H7Y",
+      "version_id": "FU2tstk7",
+      "version": "1.4.0+mc26.3"
+    },
+    {
+      "name": "Better Mount HUD",
+      "modrinth_id": "kqJFAPU9",
+      "version_id": "M3Fe5t0L",
+      "version": "1.3.1"
+    },
+    {
+      "name": "Cape Provider",
+      "modrinth_id": "orXAsira",
+      "version_id": "lnHTo4mY",
+      "version": "6.0.0"
+    },
+    {
+      "name": "Cloth Config API",
+      "modrinth_id": "9s6osm5g",
+      "version_id": "x10ElkQ0",
+      "version": "26.3.161+fabric"
+    },
+    {
+      "name": "Continuity",
+      "modrinth_id": "1IjD5062",
+      "version_id": "Jt2sCWTQ",
+      "version": "3.0.1+26.3"
+    },
+    {
+      "name": "Controlify (Controller support)",
+      "modrinth_id": "DOUdJVEm",
+      "version_id": "fo76vL20",
+      "version": "3.5.3+mc26.3"
+    },
+    {
+      "name": "Cubes Without Borders",
+      "modrinth_id": "ETlrkaYF",
+      "version_id": "26KCwNI9",
+      "version": "5.0.0+26.3"
+    },
+    {
+      "name": "Debugify",
+      "modrinth_id": "QwxR6Gcd",
+      "version_id": "FMaS2nZn",
+      "version": "26.3.0.0"
+    },
+    {
+      "name": "Dynamic FPS",
+      "modrinth_id": "LQ3K71Q1",
+      "version_id": "Jwq069rR",
+      "version": "3.11.10"
+    },
+    {
+      "name": "e4mc",
+      "modrinth_id": "qANg5Jrr",
+      "version_id": "RNDvrMAd",
+      "version": "6.2.3-fabric-modern"
+    },
+    {
+      "name": "[EMF] Entity Model Features",
+      "modrinth_id": "4I1XuqiY",
+      "version_id": "6KjYg5Be",
+      "version": "3.3.13-fabric-26.3"
+    },
+    {
+      "name": "[ETF] Entity Texture Features",
+      "modrinth_id": "BVzZfTc1",
+      "version_id": "tQx5oshc",
+      "version": "7.2.8-fabric-26.3"
+    },
+    {
+      "name": "Entity Culling",
+      "modrinth_id": "NNAgCjsB",
+      "version_id": "42iHT1ru",
+      "version": "1.12.2"
+    },
+    {
+      "name": "Fabric API",
+      "modrinth_id": "P7dR8mSH",
+      "version_id": "Zns5SSRA",
+      "version": "0.166.2+26.3"
+    },
+    {
+      "name": "Fabric Language Kotlin",
+      "modrinth_id": "Ha28R6CL",
+      "version_id": "SKW1BTL3",
+      "version": "1.14.2+kotlin.2.4.21"
+    },
+    {
+      "name": "FastQuit",
+      "modrinth_id": "x1hIzbuY",
+      "version_id": "ZZ5dfboC",
+      "version": "3.1.5+mc26.2"
+    },
+    {
+      "name": "FerriteCore",
+      "modrinth_id": "uXXizFIs",
+      "version_id": "d5ddUdiB",
+      "version": "9.0.0-fabric"
+    },
+    {
+      "name": "Iris Shaders",
+      "modrinth_id": "YL57xq9U",
+      "version_id": "vTN4NRGW",
+      "version": "1.11.7+26.3-fabric"
+    },
+    {
+      "name": "LambDynamicLights - Dynamic Lights",
+      "modrinth_id": "yBW8D80W",
+      "version_id": "rylKnJ4M",
+      "version": "4.13.0+26.3"
+    },
+    {
+      "name": "Language Reload",
+      "modrinth_id": "uLbm7CG6",
+      "version_id": "QVn4cccd",
+      "version": "1.7.8+26.3"
+    },
+    {
+      "name": "Lithium",
+      "modrinth_id": "gvQqBUqZ",
+      "version_id": "Lal8mJGR",
+      "version": "mc26.3-0.26.4-fabric"
+    },
+    {
+      "name": "Main Menu Credits",
+      "modrinth_id": "qJDfP7WN",
+      "version_id": "swCvQBI6",
+      "version": "1.4.0+26.2"
+    },
+    {
+      "name": "MixinTrace Reborn",
+      "modrinth_id": "Ok6FyXJ9",
+      "version_id": "j3SeQVjR",
+      "version": "1.0-26.1"
+    },
+    {
+      "name": "ModernFix-mVUS",
+      "modrinth_id": "TjSm1wrD",
+      "version_id": "pa9cAfYg",
+      "version": "5.27.20-build.2"
+    },
+    {
+      "name": "Mod Menu",
+      "modrinth_id": "mOgUt4GM",
+      "version_id": "xckkBHD5",
+      "version": "21.0.1"
+    },
+    {
+      "name": "More Chat History",
+      "modrinth_id": "8qkXwOnk",
+      "version_id": "qpDhYv1Y",
+      "version": "2.0.0"
+    },
+    {
+      "name": "More Culling",
+      "modrinth_id": "51shyZVL",
+      "version_id": "5jIORlSK",
+      "version": "1.9.1"
+    },
+    {
+      "name": "OptiGUI",
+      "modrinth_id": "JuksLGBQ",
+      "version_id": "rRPZGCYn",
+      "version": "2.3.0-beta.11+26.3"
+    },
+    {
+      "name": "Paginated Advancements & Custom Frames",
+      "modrinth_id": "pJogNFap",
+      "version_id": "coMs94me",
+      "version": "2.9.0+26.3"
+    },
+    {
+      "name": "Text Placeholder API",
+      "modrinth_id": "eXts2L7r",
+      "version_id": "NDqH16LT",
+      "version": "3.1.0-beta.1+26.2"
+    },
+    {
+      "name": "Polytone",
+      "modrinth_id": "3qAYkBMB",
+      "version_id": "M1v5q9id",
+      "version": "26.3-6.9.0"
+    },
+    {
+      "name": "Puzzle",
+      "modrinth_id": "3IuO68q1",
+      "version_id": "zLgrUpvu",
+      "version": "2.3.1+26.3-fabric"
+    },
+    {
+      "name": "Reese's Sodium Options",
+      "modrinth_id": "Bh37bMuy",
+      "version_id": "EfchygKx",
+      "version": "mc26.3-2.2.5+fabric"
+    },
+    {
+      "name": "Renice Shot",
+      "modrinth_id": "ZDCwiIc3",
+      "version_id": "cqRSJ7PC",
+      "version": "1.2.1+mc26.3"
+    },
+    {
+      "name": "Remove Reloading Screen",
+      "modrinth_id": "ZP7xHXtw",
+      "version_id": "KWzRPho7",
+      "version": "5.3.0+mc26.3"
+    },
+    {
+      "name": "Skyboxify",
+      "modrinth_id": "DWuwk8aA",
+      "version_id": "LSewIGOo",
+      "version": "3.4"
+    },
+    {
+      "name": "Sodium Extra",
+      "modrinth_id": "PtjYWJkn",
+      "version_id": "fs5l9Q1U",
+      "version": "mc26.3-0.9.5+fabric"
+    },
+    {
+      "name": "Sodium",
+      "modrinth_id": "AANobbMI",
+      "version_id": "bAZQdGpg",
+      "version": "mc26.3-0.9.2-fabric"
+    },
+    {
+      "name": "Sodium Shadowy Path Blocks (SSPB)",
+      "modrinth_id": "EIa1eiMm",
+      "version_id": "gobiZrtK",
+      "version": "8.0.0-fabric"
+    },
+    {
+      "name": "YetAnotherConfigLib (YACL)",
+      "modrinth_id": "1eAoo2KR",
+      "version_id": "s9SjoFu1",
+      "version": "3.9.7+26.3-fabric"
+    },
+    {
+      "name": "Zoomify (Zoom)",
+      "modrinth_id": "w7ThoJFB",
+      "version_id": "RUBpNu00",
+      "version": "2.17.0+mc26.3"
+    }
+  ],
+  "resourcepacks": [
+    {
+      "name": "Chat Reporting Helper",
+      "modrinth_id": "tN4E9NfV",
+      "version_id": "ffA5QMKH",
+      "version": "7.0.3"
+    },
+    {
+      "name": "Translations for Sodium",
+      "modrinth_id": "yfDziwn1",
+      "version_id": "FlcDHEv4",
+      "version": "v9.1.0"
+    }
+  ],
+  "extras_files": [
+    {
+      "path": "config/crash_assistant/config.toml",
+      "sha": "27dd7899f532a10ca6c5fb1e81180e96795d44d0",
+      "size": 24157
+    },
+    {
+      "path": "config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
+      "sha": "d4655792fa2fa2adeb42af708a96f828de051b2c",
+      "size": 9694
+    },
+    {
+      "path": "config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
+      "sha": "64029de1d65ad3efc8939edf13dbe30f192ab357",
+      "size": 9332
+    },
+    {
+      "path": "config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
+      "sha": "aa675c983518f2bbe94db1a91791d8bb2bff8619",
+      "size": 8175
+    },
+    {
+      "path": "config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
+      "sha": "e202e0023c6e38609314b53980bd3e6e47fdd5bd",
+      "size": 6667
+    },
+    {
+      "path": "config/fabric_loader_dependencies.json",
+      "sha": "811002796c16f5531fdf30ffa52dfddad66ad033",
+      "size": 171
+    },
+    {
+      "path": "config/isxander-main-menu-credits.json",
+      "sha": "b63572b352c96257a3edc979557b2a3b8ecad733",
+      "size": 522
+    },
+    {
+      "path": "config/modpack_defaults/config/BBEConfig.json",
+      "sha": "5460e0f28ef3230faf8ec332d481b37f53497bed",
+      "size": 109
+    },
+    {
+      "path": "config/modpack_defaults/config/PaginatedAdvancements.json5",
+      "sha": "04a5801959c02039d268e563802a98a4471b5977",
+      "size": 284
+    },
+    {
+      "path": "config/modpack_defaults/config/bettergrass.json",
+      "sha": "87d49325a121fdbd98bca2b9ecafce0ff7e43482",
+      "size": 37
+    },
+    {
+      "path": "config/modpack_defaults/config/cape-provider/config.json",
+      "sha": "c3a0a22538ee568b22281bb671f1632b700baf86",
+      "size": 428
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/config.toml",
+      "sha": "27dd7899f532a10ca6c5fb1e81180e96795d44d0",
+      "size": 24157
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/be_by.json",
+      "sha": "34e15cc050fda63fa7643dab04ec472d8b4eb0cf",
+      "size": 6311
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/en_us.json",
+      "sha": "d4655792fa2fa2adeb42af708a96f828de051b2c",
+      "size": 9694
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_es.json",
+      "sha": "121fe049f8f2b41843b72a6704a6d46328bc8b6d",
+      "size": 6413
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/es_ve.json",
+      "sha": "121fe049f8f2b41843b72a6704a6d46328bc8b6d",
+      "size": 6413
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/et_ee.json",
+      "sha": "38e2bca9827b91b237d371c08947eb7b78c2f4cb",
+      "size": 8678
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/fr_fr.json",
+      "sha": "d770424e83e1a16cd8a187f8ca7f0bae589c9875",
+      "size": 5527
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/he_il.json",
+      "sha": "50eef0c3a37ad667ef5dec7bfdd0010d6bb092ba",
+      "size": 10167
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/it_it.json",
+      "sha": "6b68c5cea0b975ffb46ad6c4e9af93da61deaa9b",
+      "size": 6454
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ms_my.json",
+      "sha": "71ced0c6741d883e62a9eae6c97348af64941fcf",
+      "size": 9601
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/pl_pl.json",
+      "sha": "64029de1d65ad3efc8939edf13dbe30f192ab357",
+      "size": 9332
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ro_ro.json",
+      "sha": "13235b703c9d46555292502c5824af3082bdd24f",
+      "size": 5943
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/ru_ru.json",
+      "sha": "4db0c0aa51d95f62fed758ff124a4b2a51d9446a",
+      "size": 9553
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/uk_ua.json",
+      "sha": "711e0961a16ed44e1acdfeb0c618b6d1e607807e",
+      "size": 12456
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/vi_vn.json",
+      "sha": "9bad80a9b382430d0fdadafd190f5de7693b3f05",
+      "size": 7593
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_cn.json",
+      "sha": "aa675c983518f2bbe94db1a91791d8bb2bff8619",
+      "size": 8175
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zh_tw.json",
+      "sha": "69aa0fa876618a0ce2be0162e69ecc28f0c6c333",
+      "size": 8800
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/crash_assistant_localization_overrides/zlm_arab.json",
+      "sha": "50f85f3fa8cfb0fab37546ec4f2a87780328af3b",
+      "size": 9590
+    },
+    {
+      "path": "config/modpack_defaults/config/crash_assistant/scripts/log_analysis/blame-mods.jexl",
+      "sha": "e202e0023c6e38609314b53980bd3e6e47fdd5bd",
+      "size": 6667
+    },
+    {
+      "path": "config/modpack_defaults/config/cwb.json",
+      "sha": "25d9f39fb9d6b71d790fd59661133ceed57e0dc6",
+      "size": 162
+    },
+    {
+      "path": "config/modpack_defaults/config/debugify.json",
+      "sha": "3b49bbfa4d145e69773d4a4a22c398944d2e7119",
+      "size": 133
+    },
+    {
+      "path": "config/modpack_defaults/config/dynamic_fps.json",
+      "sha": "5681e99776fcefd1eb92609e4f2156cab9b03eeb",
+      "size": 253
+    },
+    {
+      "path": "config/modpack_defaults/config/entity_texture_features.json",
+      "sha": "5826f4e687e62cc58da824b582415026af6f08e7",
+      "size": 148
+    },
+    {
+      "path": "config/modpack_defaults/config/fabric_loader_dependencies.json",
+      "sha": "811002796c16f5531fdf30ffa52dfddad66ad033",
+      "size": 171
+    },
+    {
+      "path": "config/modpack_defaults/config/fastquit.toml",
+      "sha": "d4fbaaeefe4e01e3745ee4219ecd3faa7a994009",
+      "size": 99
+    },
+    {
+      "path": "config/modpack_defaults/config/iris.properties",
+      "sha": "4d245882c2460451bf3e51b800f3ca720d96b2e8",
+      "size": 73
+    },
+    {
+      "path": "config/modpack_defaults/config/isxander-main-menu-credits.json",
+      "sha": "b63572b352c96257a3edc979557b2a3b8ecad733",
+      "size": 522
+    },
+    {
+      "path": "config/modpack_defaults/config/lambdynlights.toml",
+      "sha": "8166073659ff14deec83c7c2e273e10bd15803a3",
+      "size": 161
+    },
+    {
+      "path": "config/modpack_defaults/config/midnightlib.json",
+      "sha": "ca6c3f6150d34d7205bdd42f2ccc612925fcbe6f",
+      "size": 30
+    },
+    {
+      "path": "config/modpack_defaults/config/modernfix-mixins.properties",
+      "sha": "d27c953c5f4defe4446d7628c8e03c4be0ce6e6a",
+      "size": 139
+    },
+    {
+      "path": "config/modpack_defaults/config/modmenu.json",
+      "sha": "a783a7bff7b10772c06f07c54fc55c88ff66fca6",
+      "size": 812
+    },
+    {
+      "path": "config/modpack_defaults/config/moreculling.toml",
+      "sha": "f9987a7072e0e1559f9a857df51f0e26d5de1718",
+      "size": 539
+    },
+    {
+      "path": "config/modpack_defaults/config/reeses_sodium_options.json",
+      "sha": "cdab3826aba55b1ab3e4568a9eaaf1c9c02b1381",
+      "size": 647
+    },
+    {
+      "path": "config/modpack_defaults/config/renice-shot.properties",
+      "sha": "75a70c22f74a145ca0a2e1b1ce00850875c6526f",
+      "size": 167
+    },
+    {
+      "path": "config/modpack_defaults/config/rrls.toml",
+      "sha": "b72ea2d3c7e267fbda2452233e0cc669159f52cc",
+      "size": 1000
+    },
+    {
+      "path": "config/modpack_defaults/config/sodium-extra-options.json",
+      "sha": "e085869db9e6cacdb795ecec6c3b0f079747631a",
+      "size": 53
+    },
+    {
+      "path": "config/modpack_defaults/config/sodium-shadowy-path-blocks-options.json",
+      "sha": "24f13d9fbdbed9918c63fce931e13d7e63128e4d",
+      "size": 92
+    },
+    {
+      "path": "config/modpack_defaults/debug-profile.json",
+      "sha": "885dfecb0e699ae619276221e825854d91232282",
+      "size": 645
+    },
+    {
+      "path": "config/modpack_defaults/options.txt",
+      "sha": "63ad334add506c5de95390bb5649dcc5d3bbfc2a",
+      "size": 1006
+    },
+    {
+      "path": "resourcepacks/ModMenuHelper.zip",
+      "sha": "6aa4e535c47b0d37485fbeda645970dfea5e502a",
+      "size": 89979
+    }
+  ],
+  "extras_version": 1
+}
