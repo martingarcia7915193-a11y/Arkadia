@@ -1,9 +1,105 @@
 {
   "id": "test",
   "name": "TEST",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
-  "modloader_version": "21.1.268"
+  "modloader_version": "21.1.268",
+  "description": "Modpacks de prueba",
+  "mods": [
+    {
+      "name": "Create",
+      "curseforge_id": 328085,
+      "version_id": "7963363",
+      "version": "Create 6.0.10 for mc1.21.1"
+    },
+    {
+      "name": "Just Enough Items (JEI)",
+      "curseforge_id": 238222,
+      "version_id": "9882346",
+      "version": "19.76.1.484 for NeoForge 1.21.1"
+    },
+    {
+      "name": "MezzConfig",
+      "curseforge_id": 1689768,
+      "version_id": "9527937",
+      "version": "MezzConfig 0.7.1 for NeoForge 1.21.1"
+    },
+    {
+      "name": "Sodium",
+      "curseforge_id": 394468,
+      "version_id": "9877478",
+      "version": "Sodium 0.8.14-beta.3 for NeoForge 1.21.1"
+    },
+    {
+      "name": "(Sodium) Chloride",
+      "curseforge_id": 931925,
+      "version_id": "8462029",
+      "version": "chloride-1.8.1-NEOFORGE-1.21.1"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-11-29T06:42:59.755Z",
+      "version": "1.0.1",
+      "author": "Martion000",
+      "resumen": "+5",
+      "changes": [
+        "+ Create",
+        "+ Just Enough Items (JEI)",
+        "+ MezzConfig",
+        "+ Sodium",
+        "+ (Sodium) Chloride"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Create",
+            "lista": "mods",
+            "clave": "c:328085"
+          },
+          {
+            "nombre": "Just Enough Items (JEI)",
+            "lista": "mods",
+            "clave": "c:238222"
+          },
+          {
+            "nombre": "MezzConfig",
+            "lista": "mods",
+            "clave": "c:1689768"
+          },
+          {
+            "nombre": "Sodium",
+            "lista": "mods",
+            "clave": "c:394468"
+          },
+          {
+            "nombre": "(Sodium) Chloride",
+            "lista": "mods",
+            "clave": "c:931925"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.0",
+            "a": "1.0.1"
+          },
+          {
+            "campo": "description",
+            "nombre": "descripción",
+            "de": "",
+            "a": "Modpacks de prueba"
+          }
+        ],
+        "extras": null,
+        "cuantos": 7,
+        "hayCambios": true
+      }
+    }
+  ]
 }
