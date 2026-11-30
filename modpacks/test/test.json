@@ -1,7 +1,7 @@
 {
   "id": "test",
   "name": "TEST",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -49,9 +49,46 @@
       "curseforge_id": 317780,
       "version_id": "9067277",
       "version": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+    },
+    {
+      "name": "Mouse Tweaks",
+      "curseforge_id": 60089,
+      "version_id": "5637846",
+      "version": "[1.21+ NeoForge] Mouse Tweaks 2.26.1"
     }
   ],
   "changelog": [
+    {
+      "date": "2026-11-30T07:38:09.127Z",
+      "version": "1.0.3",
+      "author": "Martion000",
+      "resumen": "+1",
+      "changes": [
+        "+ Mouse Tweaks"
+      ],
+      "cambios": {
+        "agregados": [
+          {
+            "nombre": "Mouse Tweaks",
+            "lista": "mods",
+            "clave": "c:60089"
+          }
+        ],
+        "quitados": [],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.2",
+            "a": "1.0.3"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-11-29T06:55:18.875Z",
       "version": "1.0.2",
