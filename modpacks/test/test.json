@@ -1,7 +1,7 @@
 {
   "id": "test",
   "name": "TEST",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -58,16 +58,51 @@
     },
     {
       "name": "Satisfactory Builder",
-      "version_id": "0.1.0-neoforge-1.21.1",
-      "version": "0.1.0",
-      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/Arkadia/main/mods/satisbuilder/0.1.0-neoforge-1.21.1/satisbuilder-0.1.0.jar",
+      "version_id": "1.0-neoforge-1.21.1",
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/Arkadia/main/mods/satisbuilder/1.0-neoforge-1.21.1/satisbuilder-0.1.0.jar",
       "nombreArchivo": "satisbuilder-0.1.0.jar",
       "arkadia_id": "satisbuilder",
-      "hash": "b0389eb89dc5560af70affe6edb52bd85821dfd1",
-      "tamaño": 114749
+      "hash": "2a5c9978b747ab847547727088e5a516b5a5244a",
+      "tamaño": 140537
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-01T01:42:14.565Z",
+      "version": "1.0.5",
+      "author": "Martion000",
+      "resumen": "1 actualizados",
+      "changes": [
+        "~ Satisfactory Builder (0.1.0 → 1.0)"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [],
+        "actualizados": [
+          {
+            "nombre": "Satisfactory Builder",
+            "lista": "mods",
+            "clave": "a:satisbuilder",
+            "de": "0.1.0",
+            "a": "1.0",
+            "deId": "0.1.0-neoforge-1.21.1",
+            "aId": "1.0-neoforge-1.21.1"
+          }
+        ],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.4",
+            "a": "1.0.5"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-01T01:17:03.369Z",
       "version": "1.0.4",
