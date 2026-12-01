@@ -1,0 +1,29 @@
+{
+  "mods": [
+    {
+      "id": "satisbuilder",
+      "nombre": "Satisfactory Builder",
+      "descripcion": "Llave de construcción al estilo Satisfactory: piezas prefabricadas con holograma, desmantelado y planos compatibles con Create.",
+      "autor": "Martion",
+      "creado": "2026-12-01T01:16:44.7861204Z",
+      "versiones": [
+        {
+          "id": "0.1.0-neoforge-1.21.1",
+          "version": "0.1.0",
+          "mc": [
+            "1.21.1"
+          ],
+          "loaders": [
+            "neoforge"
+          ],
+          "archivo": "satisbuilder-0.1.0.jar",
+          "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/Arkadia/main/mods/satisbuilder/0.1.0-neoforge-1.21.1/satisbuilder-0.1.0.jar",
+          "sha1": "b0389eb89dc5560af70affe6edb52bd85821dfd1",
+          "tamaño": 114749,
+          "fecha": "2026-12-01T01:16:44.7861204Z",
+          "donde": "github"
+        }
+      ]
+    }
+  ]
+}
