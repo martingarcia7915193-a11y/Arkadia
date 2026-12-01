@@ -1,7 +1,7 @@
 {
   "id": "test",
   "name": "TEST",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minecraft_version": "1.21.1",
   "modloader": "neoforge",
   "category": "oficiales",
@@ -55,19 +55,40 @@
       "curseforge_id": 60089,
       "version_id": "5637846",
       "version": "[1.21+ NeoForge] Mouse Tweaks 2.26.1"
-    },
-    {
-      "name": "Satisfactory Builder",
-      "version_id": "1.0-neoforge-1.21.1",
-      "version": "1.0",
-      "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/Arkadia/main/mods/satisbuilder/1.0-neoforge-1.21.1/satisbuilder-0.1.0.jar",
-      "nombreArchivo": "satisbuilder-0.1.0.jar",
-      "arkadia_id": "satisbuilder",
-      "hash": "2a5c9978b747ab847547727088e5a516b5a5244a",
-      "tamaño": 140537
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-01T01:44:20.174Z",
+      "version": "1.0.6",
+      "author": "Martion000",
+      "resumen": "−1",
+      "changes": [
+        "− Satisfactory Builder"
+      ],
+      "cambios": {
+        "agregados": [],
+        "quitados": [
+          {
+            "nombre": "Satisfactory Builder",
+            "lista": "mods",
+            "clave": "a:satisbuilder"
+          }
+        ],
+        "actualizados": [],
+        "campos": [
+          {
+            "campo": "version",
+            "nombre": "versión del modpack",
+            "de": "1.0.5",
+            "a": "1.0.6"
+          }
+        ],
+        "extras": null,
+        "cuantos": 2,
+        "hayCambios": true
+      }
+    },
     {
       "date": "2026-12-01T01:42:14.565Z",
       "version": "1.0.5",
