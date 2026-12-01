@@ -8,6 +8,22 @@
       "creado": "2026-12-01T01:16:44.7861204Z",
       "versiones": [
         {
+          "id": "1.0-neoforge-1.21.1",
+          "version": "1.0",
+          "mc": [
+            "1.21.1"
+          ],
+          "loaders": [
+            "neoforge"
+          ],
+          "archivo": "satisbuilder-0.1.0.jar",
+          "url": "https://raw.githubusercontent.com/martingarcia7915193-a11y/Arkadia/main/mods/satisbuilder/1.0-neoforge-1.21.1/satisbuilder-0.1.0.jar",
+          "sha1": "2a5c9978b747ab847547727088e5a516b5a5244a",
+          "tamaño": 140537,
+          "fecha": "2026-12-01T01:40:08.9692429Z",
+          "donde": "github"
+        },
+        {
           "id": "0.1.0-neoforge-1.21.1",
           "version": "0.1.0",
           "mc": [
